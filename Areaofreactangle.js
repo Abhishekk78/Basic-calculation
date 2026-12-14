@@ -3,4 +3,4 @@ let h = Number (prompt("Ente number of h : "))
 
 
 let area = l * h 
-console.log('Area of reactangle is : ' + area)
+alert('Area of reactangle is : ' + area)
